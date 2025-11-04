@@ -1,0 +1,7 @@
+8. 
+No entiendo para que esta el checkbox
+hay inconsistencias en el href y el texto
+
+12.
+La navbar esta ensima del contenido 
+la ul del navbar deberia tener flexbox
